@@ -1,0 +1,115 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.panel-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+}
+
+.panel-subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.7rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.page-title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.7rem, 2.3vw, 2.4rem);
+}
+
+.page-subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.status-card {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 0.9rem;
+  border: 1px dashed var(--border);
+  text-align: center;
+  background: #fbf8f1;
+  color: var(--muted);
+}
+
+.details-panel {
+  padding: 2rem;
+}
+
+.details-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.details-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 2rem;
+}
+
+.details-card {
+  background: #fbf8f2;
+  border: 1px solid rgba(223, 200, 155, 0.244);
+  border-radius: 0.9rem;
+  padding: 1.25rem;
+}
+
+.details-card h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.details-card p {
+  margin-bottom: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.details-row {
+  background: #e7dfd1;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.75rem 0.85rem;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+  transform-origin: center;
+}
+
+.details-row:hover {
+  background: #e7dfd1cc;
+  transform: scale(1.01);
+  box-shadow: 0 10px 24px rgba(31, 44, 40, 0.08);
+}
+
+.details-row:last-child {
+  margin-bottom: 0;
+}
+
+.details-label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.details-value {
+  font-weight: 600;
+  color: var(--text);
+}
